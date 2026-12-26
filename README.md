@@ -47,6 +47,8 @@ Gerçek emir özelliklerinin kullanılabilirliği uygulama sürümüne, aktif g�
 
 ## Free tools & learning / Ücretsiz araçlar
 
+- [Futures risk management and bot user guide / Kripto Vadeli İşlem Risk Yönetimi ve Bot Kullanım Rehberi (PDF V1.1)](TrolBot-Kripto-Vadeli-Islem-Risk-Yonetimi-Rehberi.pdf)
+
 - [Crypto calculation center / Kripto hesaplama merkezi](https://trolbotapp.blogspot.com/p/hesaplamalar.html)
 - [Futures LONG/SHORT profit and loss calculator](https://trolbotapp.blogspot.com/2026/12/kripto-futures-long-short-kar-zarar-hesaplayici.html)
 - [Leverage and nominal position calculator](https://trolbotapp.blogspot.com/2026/12/kripto-kaldirac-nominal-pozisyon-hesaplayici.html)
